@@ -1,0 +1,33 @@
+.actionBox{
+    width: 16%;
+}
+
+.heading{
+    font-weight: bold;
+    font-size: 60px;
+}
+.BtnHover:hover{
+    color: white !important;
+}
+
+.editpage,
+.addPage{
+    height: 100vh;
+}
+
+.editForm,
+.addForm{
+    border: 2px solid black;
+    width: 33%;
+    height: 60%;
+    flex-direction: column ;
+}
+
+.editForm input,
+.addForm input{
+    width: 75%;
+    margin-top: 12px;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 0 auto 0 auto;
+}
